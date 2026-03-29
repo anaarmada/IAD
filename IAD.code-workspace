@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "IAD",
+			"path": "IAD"
+		}
+	],
+	"settings": {
+		"python-envs.defaultEnvManager": "ms-python.python:system"
+	}
+}
